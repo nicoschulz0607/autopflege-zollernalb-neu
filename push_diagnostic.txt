@@ -1,0 +1,17 @@
+﻿git : Pushing to https://gi
+thub.com/nicoschulz0607/aut
+opflege-zollernalb-neu.git
+In Zeile:1 Zeichen:1
++ git push -v origin-neu 
+main:main 2>&1 | Out-File 
+push_diagnostic.txt  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpecified: (Pus  
+  hing to http...lernalb   
+ -neu.git:String) [], R    
+emoteException
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 

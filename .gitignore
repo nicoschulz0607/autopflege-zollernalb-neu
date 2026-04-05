@@ -1,0 +1,32 @@
+# node_modules
+website/node_modules/
+
+# Next.js build output
+website/.next/
+website/out/
+
+# Environment files
+.env*
+website/.env*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large Binary files / Installers
+*.exe
+*.msi
+
+# Local agents and skills
+.agents/
+temp_agency_skill/
+skills-lock.json
+
+# Misc
+*.log
+website/next-env.d.ts
+website/*.tsbuildinfo
+
+# Claude Agent Metadata
+.claude/
+
